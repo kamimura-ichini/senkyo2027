@@ -46,8 +46,9 @@ git push -u origin main
 
 ## Cursor から PR（月次マイルストーン付き）
 
-手順は [docs/CURSOR-PR-WORKFLOW.md](docs/CURSOR-PR-WORKFLOW.md) を参照。  
-マイルストーン `YYYYMM-ichini` を自動作成してから `gh pr create` する場合:
+**senkyo2027 で PR するときは [docs/share/cursor-pr/WORKFLOW.md](docs/share/cursor-pr/WORKFLOW.md) に従い、`create-pr.sh` を使う。**
+
+共有用ファイル一式: [docs/share/cursor-pr/](docs/share/cursor-pr/)
 
 ```bash
 chmod +x scripts/*.sh
