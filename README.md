@@ -44,6 +44,16 @@ git push -u origin main
 3. Branch: `main` / `/ (root)`
 4. 公開 URL の `/` が `index.html` になります
 
+## Cursor から PR（月次マイルストーン付き）
+
+手順は [docs/CURSOR-PR-WORKFLOW.md](docs/CURSOR-PR-WORKFLOW.md) を参照。  
+マイルストーン `YYYYMM-ichini` を自動作成してから `gh pr create` する場合:
+
+```bash
+chmod +x scripts/*.sh
+./scripts/create-pr.sh "PRタイトル" pr-body.md
+```
+
 ## 補足
 
 - ヘッダー・フッターは後日共通コンポーネントへ差し替え予定のスタブです
