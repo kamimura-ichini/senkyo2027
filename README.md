@@ -44,6 +44,17 @@ git push -u origin main
 3. Branch: `main` / `/ (root)`
 4. 公開 URL の `/` が `index.html` になります
 
+## Cursor から PR（月次マイルストーン付き）
+
+**senkyo2027 で PR するときは [docs/share/cursor-pr/WORKFLOW.md](docs/share/cursor-pr/WORKFLOW.md) に従い、`create-pr.sh` を使う。**
+
+共有用ファイル一式: [docs/share/cursor-pr/](docs/share/cursor-pr/)
+
+```bash
+chmod +x scripts/*.sh
+./scripts/create-pr.sh "PRタイトル" pr-body.md
+```
+
 ## 補足
 
 - ヘッダー・フッターは後日共通コンポーネントへ差し替え予定のスタブです
